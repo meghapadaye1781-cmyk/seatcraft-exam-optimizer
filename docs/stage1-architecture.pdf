@@ -3,9 +3,9 @@
 2 0 obj << /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >> endobj
 3 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
 4 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >> endobj
-5 0 obj << /Length 2310 >> stream
+5 0 obj << /Length 2306 >> stream
 BT /F1 11 Tf 50 740 Td 14 TL
-(SeatCraft · Exam Seating Optimizer ? Stage 1 Architecture) Tj T*
+(SeatCraft · Exam Seating Optimizer - Stage 1 Architecture) Tj T*
 () Tj T*
 (1. System Overview) Tj T*
 (SeatCraft is a zero-server, client-side web application hosted on GitHub Pages. It) Tj T*
@@ -14,14 +14,14 @@ BT /F1 11 Tf 50 740 Td 14 TL
 (adjacency rules.) Tj T*
 () Tj T*
 (2. Core Modules & Data Flow) Tj T*
-(text) Tj T*
-([ CSV Roster ] ???) Tj T*
-(???? [ 1. State Store ] ??? [ 2. Penalty Scorer ]) Tj T*
-([ Room JSON ]  ???           ?                        ?) Tj T*
-(? \(Swap & Improve\)       ?) Tj T*
-([ 3. Auto-Optimizer ] ??? [ Violation List ]) Tj T*
-(?) Tj T*
-(?) Tj T*
+() Tj T*
+([ CSV Roster ] --+) Tj T*
+(+--> [ 1. State Store ] --> [ 2. Penalty Scorer ]) Tj T*
+([ Room JSON ]  --+           ^                        |) Tj T*
+(| \(Swap & Improve\)       v) Tj T*
+([ 3. Auto-Optimizer ] <-- [ Violation List ]) Tj T*
+(|) Tj T*
+(v) Tj T*
 ([ 4. UI Grid / Swap Tester / Print View ]) Tj T*
 () Tj T*
 () Tj T*
@@ -69,13 +69,13 @@ BT /F1 11 Tf 50 740 Td 14 TL
 (subject must not sit side-by-side or on the same bench, \(3\) consecutive roll numbers) Tj T*
 (must maintain at least a 1-seat gap, and \(4\) broken benches or pillar-blocked spots) Tj T*
 (must remain unassigned with fast re-assignment support for exam-morning changes.]) Tj T*
-(* Mapped Classrooms \(3 Rooms ? 125 Usable Seats Total\):) Tj T*
-(1. Room 101 \(Ground Floor\): 8 rows × 6 columns \(48 total slots; 2 broken benches at) Tj T*
+(* Mapped Classrooms \(3 Rooms - 125 Usable Seats Total\):) Tj T*
+(1. Room 101 \(Ground Floor\): 8 rows x 6 columns \(48 total slots; 2 broken benches at) Tj T*
 (R3-C4 and R6-C2; 1 structural pillar blocking R4-C5; 45 usable seats including 8) Tj T*
 (accessible aisle seats\).) Tj T*
-(2. Room 204 \(First Floor\): 7 rows × 6 columns \(42 total slots; 1 broken bench at) Tj T*
+(2. Room 204 \(First Floor\): 7 rows x 6 columns \(42 total slots; 1 broken bench at) Tj T*
 (R5-C3; 1 structural pillar blocking R2-C4; 40 usable seats\).) Tj T*
-(3. Room 205 \(First Floor\): 7 rows × 6 columns \(42 total slots; 2 broken benches at) Tj T*
+(3. Room 205 \(First Floor\): 7 rows x 6 columns \(42 total slots; 2 broken benches at) Tj T*
 (R1-C5 and R6-C1; no pillars; 40 usable seats\).) Tj T*
 ET
 endstream endobj
@@ -87,9 +87,9 @@ xref
 0000000121 00000 n 
 0000000191 00000 n 
 0000000317 00000 n 
-0000002679 00000 n 
-0000002805 00000 n 
+0000002675 00000 n 
+0000002801 00000 n 
 trailer << /Size 8 /Root 1 0 R >>
 startxref
-4452
+4448
 %%EOF
